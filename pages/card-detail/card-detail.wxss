@@ -1,0 +1,88 @@
+page {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 100vh
+}
+
+.container {
+    -webkit-align-items: center;
+    align-items: center;
+    height: 100%;
+    padding: 20px 30px 40px
+}
+
+.container,.readed-info {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    width: 100%
+}
+
+.readed-info {
+    background-color: #36f;
+    border-radius: 8px;
+    height: 420rpx;
+    max-height: 400px;
+    max-width: 500px;
+    padding: 20px
+}
+
+.card-name {
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-justify-content: space-between;
+    justify-content: space-between
+}
+
+.card-name,.info-text {
+    display: -webkit-flex;
+    display: flex
+}
+
+.info-text {
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    font-size: 34rpx;
+    margin-top: 15px
+}
+
+.info-text wx-text {
+    margin-bottom: 4rpx
+}
+
+.action-list {
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    margin-top: 40px;
+    width: 100%
+}
+
+.action-item,.action-list {
+    display: -webkit-flex;
+    display: flex
+}
+
+.action-item {
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 10px
+}
+
+.button-group {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    margin-top: auto;
+    width: 100%
+}
+
+.action-btn {
+    margin-bottom: 20px;
+    width: 80%
+}

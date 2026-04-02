@@ -1,0 +1,39 @@
+.header {
+    -webkit-justify-content: space-between;
+    justify-content: space-between
+}
+
+.header,.list-container {
+    display: -webkit-flex;
+    display: flex
+}
+
+.list-container {
+    -webkit-flex-direction: column;
+    flex-direction: column
+}
+
+.list {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    height: 28px;
+    -webkit-justify-content: space-between;
+    justify-content: space-between
+}
+
+.action-icon {
+    width: -webkit-fit-content;
+    width: fit-content
+}
+
+.divide {
+    margin-left: 10px;
+    margin-right: 10px
+}
+
+.text2 {
+    text-align: center;
+    width: 150px
+}

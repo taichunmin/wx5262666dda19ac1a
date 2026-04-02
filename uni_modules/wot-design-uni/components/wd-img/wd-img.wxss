@@ -1,0 +1,16 @@
+.wd-img.data-v-fd7ed4c6 {
+    display: inline-block;
+    position: relative
+}
+
+.wd-img__image.data-v-fd7ed4c6 {
+    box-sizing: border-box;
+    display: block;
+    height: 100%;
+    width: 100%
+}
+
+.wd-img.is-round.data-v-fd7ed4c6 {
+    border-radius: 50%;
+    overflow: hidden
+}

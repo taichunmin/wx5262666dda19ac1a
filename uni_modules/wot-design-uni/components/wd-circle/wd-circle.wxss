@@ -1,0 +1,16 @@
+.wd-circle.data-v-b1dc3dfc {
+    display: inline-block;
+    position: relative;
+    text-align: center
+}
+
+.wd-circle__text.data-v-b1dc3dfc {
+    color: var(--wot-circle-text-color,var(--wot-color-content,#262626));
+    left: 0;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: 100%;
+    z-index: 1
+}

@@ -1,0 +1,10 @@
+page {
+    background-color: #efefef
+}
+
+.right-slot {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex
+}

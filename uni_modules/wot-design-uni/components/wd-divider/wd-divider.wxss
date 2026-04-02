@@ -1,0 +1,82 @@
+.wot-theme-dark .wd-divider.data-v-261f4227 {
+    color: var(--wot-dark-color3,hsla(36,10%,90%,.8))
+}
+
+.wot-theme-dark .wd-divider__line.data-v-261f4227 {
+    background: var(--wot-dark-color-gray,var(--wot-color-secondary,#595959))
+}
+
+.wd-divider.data-v-261f4227 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: var(--wot-divider-color,rgba(0,0,0,.45));
+    display: -webkit-flex;
+    display: flex;
+    font-size: var(--wot-divider-fs,14px);
+    margin: var(--wot-divider-margin,16px 0);
+    padding: var(--wot-divider-padding,0 var(--wot-size-side-padding,15px));
+    position: relative
+}
+
+.wd-divider.data-v-261f4227:after,.wd-divider.data-v-261f4227:before {
+    border-color: var(--wot-divider-line-color,currentColor);
+    border-style: solid;
+    border-width: var(--wot-divider-line-height,1px) 0 0;
+    box-sizing: border-box;
+    display: block;
+    -webkit-flex: 1;
+    flex: 1
+}
+
+.wd-divider.data-v-261f4227:before {
+    content: ""
+}
+
+.wd-divider--center.data-v-261f4227:after,.wd-divider--left.data-v-261f4227:after,.wd-divider--right.data-v-261f4227:after {
+    content: "";
+    margin-left: var(--wot-divider-content-left-margin,12px)
+}
+
+.wd-divider--center.data-v-261f4227:before,.wd-divider--left.data-v-261f4227:before,.wd-divider--right.data-v-261f4227:before {
+    margin-right: var(--wot-divider-content-right-margin,12px)
+}
+
+.wd-divider--left.data-v-261f4227:before {
+    max-width: var(--wot-divider-content-left-width,10%)
+}
+
+.wd-divider--right.data-v-261f4227:after {
+    max-width: var(--wot-divider-content-right-width,10%)
+}
+
+.wd-divider.is-hairline.data-v-261f4227:after,.wd-divider.is-hairline.data-v-261f4227:before {
+    -webkit-transform: scaleY(.5);
+    transform: scaleY(.5)
+}
+
+.wd-divider.is-dashed.data-v-261f4227:after,.wd-divider.is-dashed.data-v-261f4227:before {
+    border-style: dashed
+}
+
+.wd-divider--vertical.data-v-261f4227 {
+    display: inline-block;
+    height: var(--wot-divider-vertical-height,16px);
+    margin: var(--wot-divider-vertical-content-margin,0 8px);
+    padding: 0;
+    vertical-align: middle;
+    width: var(--wot-divider-vertical-line-width,1px)
+}
+
+.wd-divider--vertical.data-v-261f4227:before {
+    border-width: 0 0 0 var(--wot-divider-vertical-line-width,1px);
+    height: 100%
+}
+
+.wd-divider--vertical.data-v-261f4227:after {
+    display: none
+}
+
+.wd-divider--vertical.is-hairline.data-v-261f4227:before {
+    -webkit-transform: scaleX(.5);
+    transform: scaleX(.5)
+}

@@ -1,0 +1,25 @@
+{
+  "navigationBarTitleText": "设备",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "device-status": "../../components/device-status/device-status",
+    "apple-battery": "../../components/apple-battery/apple-battery",
+    "cu-slot": "../../components/cu-slot/cu-slot",
+    "ic-icon": "../../components/ic-icon/ic-icon",
+    "wd-input": "../../uni_modules/wot-design-uni/components/wd-input/wd-input",
+    "wd-icon": "../../uni_modules/wot-design-uni/components/wd-icon/wd-icon",
+    "wd-switch": "../../uni_modules/wot-design-uni/components/wd-switch/wd-switch",
+    "id-icon": "../../components/id-icon/id-icon",
+    "wd-message-box": "../../uni_modules/wot-design-uni/components/wd-message-box/wd-message-box",
+    "uni-data-select": "../../uni_modules/uni-data-select/components/uni-data-select/uni-data-select",
+    "wd-button": "../../uni_modules/wot-design-uni/components/wd-button/wd-button",
+    "uni-section": "../../uni_modules/uni-section/components/uni-section/uni-section",
+    "wd-divider": "../../uni_modules/wot-design-uni/components/wd-divider/wd-divider",
+    "wd-segmented": "../../uni_modules/wot-design-uni/components/wd-segmented/wd-segmented",
+    "wd-text": "../../uni_modules/wot-design-uni/components/wd-text/wd-text",
+    "wd-popup": "../../uni_modules/wot-design-uni/components/wd-popup/wd-popup",
+    "wd-circle": "../../uni_modules/wot-design-uni/components/wd-circle/wd-circle",
+    "wd-fab": "../../uni_modules/wot-design-uni/components/wd-fab/wd-fab",
+    "wd-action-sheet": "../../uni_modules/wot-design-uni/components/wd-action-sheet/wd-action-sheet"
+  }
+}

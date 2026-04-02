@@ -1,0 +1,62 @@
+.uni-section {
+    background-color: #fff
+}
+
+.uni-section .uni-section-header {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    font-weight: 400;
+    padding: 12px 10px;
+    position: relative
+}
+
+.uni-section .uni-section-header__decoration {
+    background-color: #2979ff;
+    margin-right: 6px
+}
+
+.uni-section .uni-section-header__decoration.line {
+    border-radius: 10px;
+    height: 12px;
+    width: 4px
+}
+
+.uni-section .uni-section-header__decoration.circle {
+    border-radius: 50px;
+    height: 8px;
+    width: 8px
+}
+
+.uni-section .uni-section-header__decoration.square {
+    height: 8px;
+    width: 8px
+}
+
+.uni-section .uni-section-header__content {
+    color: #333;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-flex-direction: column;
+    flex-direction: column
+}
+
+.uni-section .uni-section-header__content .distraction {
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-flex-direction: row;
+    flex-direction: row
+}
+
+.uni-section .uni-section-header__content-sub {
+    margin-top: 2px
+}
+
+.uni-section .uni-section-content,.uni-section .uni-section-header__slot-right {
+    font-size: 14px
+}

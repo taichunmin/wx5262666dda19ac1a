@@ -1,0 +1,43 @@
+page {
+    background-color: #1f2937;
+    color: #fff
+}
+
+.container {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 100vh
+}
+
+.tabs {
+    margin: 20px
+}
+
+.content,.tab {
+    height: 100%
+}
+
+.group {
+    -webkit-align-items: center;
+    align-items: center;
+    bottom: 20px;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    padding: 20px;
+    position: fixed;
+    width: 100%
+}
+
+.group wx-button {
+    border-radius: 14px
+}
+
+.btn-secret {
+    -webkit-flex: 2;
+    flex: 2;
+    margin-left: 10px
+}

@@ -1,0 +1,30 @@
+var _objectSpread2 = require("../../../../@babel/runtime/helpers/objectSpread2");
+var e = require("../common/props.js"),
+  o = _objectSpread2(_objectSpread2({}, e.baseProps), {}, {
+    title: String,
+    value: e.makeNumericProp(""),
+    icon: String,
+    iconSize: e.numericProp,
+    label: String,
+    isLink: e.makeBooleanProp(!1),
+    to: String,
+    replace: e.makeBooleanProp(!1),
+    clickable: e.makeBooleanProp(!1),
+    size: String,
+    border: e.makeBooleanProp(void 0),
+    titleWidth: String,
+    center: e.makeBooleanProp(!1),
+    required: e.makeBooleanProp(!1),
+    vertical: e.makeBooleanProp(!1),
+    prop: String,
+    rules: e.makeArrayProp(),
+    customIconClass: e.makeStringProp(""),
+    customLabelClass: e.makeStringProp(""),
+    customValueClass: e.makeStringProp(""),
+    customTitleClass: e.makeStringProp(""),
+    valueAlign: e.makeStringProp("right"),
+    ellipsis: e.makeBooleanProp(!1),
+    useTitleSlot: e.makeBooleanProp(!0),
+    markerSide: e.makeStringProp("before")
+  });
+exports.cellProps = o;

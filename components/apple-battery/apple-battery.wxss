@@ -1,0 +1,48 @@
+.battery-container.data-v-419a4571 {
+    gap: 12rpx
+}
+
+.battery-container.data-v-419a4571,.battery-shell.data-v-419a4571 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex
+}
+
+.battery-shell.data-v-419a4571 {
+    background-color: #f2f2f7;
+    border: 2rpx solid #d1d1d6;
+    border-radius: 4rpx;
+    height: 24rpx;
+    position: relative;
+    width: 48rpx
+}
+
+.battery-fill.data-v-419a4571 {
+    border-radius: 2rpx;
+    bottom: 2rpx;
+    left: 2rpx;
+    max-width: calc(100% - 4rpx);
+    min-width: 0;
+    position: absolute;
+    top: 2rpx
+}
+
+.battery-tip.data-v-419a4571 {
+    background-color: #d1d1d6;
+    border-radius: 0 2rpx 2rpx 0;
+    height: 12rpx;
+    position: absolute;
+    right: -6rpx;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: 4rpx
+}
+
+.battery-text.data-v-419a4571 {
+    font-family: -apple-system,BlinkMacSystemFont,SF Pro Display,sans-serif;
+    font-size: 28rpx;
+    font-weight: 600;
+    letter-spacing: -0.5rpx
+}

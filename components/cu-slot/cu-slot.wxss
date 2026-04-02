@@ -1,0 +1,76 @@
+.slot-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -1px rgba(0,0,0,.06);
+    margin-bottom: 16px;
+    padding: 16px
+}
+
+.slot-header {
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 12px
+}
+
+.slot-header,.slot-title {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex
+}
+
+.slot-header-icon {
+    height: 32px;
+    width: 32px
+}
+
+.title-icon {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    width: 38px
+}
+
+.slot-title-text {
+    color: #374151;
+    font-size: 14px;
+    font-weight: 500
+}
+
+.slot-menu-btn {
+    border-radius: 9999px;
+    padding: 4px;
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+    transition: background-color .2s
+}
+
+.slot-content {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column
+}
+
+.slot-info-item {
+    height: 30px
+}
+
+.icon-container,.slot-info-item {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex
+}
+
+.icon-container {
+    -webkit-justify-content: center;
+    justify-content: center;
+    width: 38px
+}
+
+.slot-info-text {
+    color: #4b5563;
+    font-size: 14px
+}

@@ -1,0 +1,96 @@
+.wot-theme-dark .wd-segmented.data-v-b5ba050b {
+    background: var(--wot-dark-background2,#1b1b1b)
+}
+
+.wot-theme-dark .wd-segmented__item.data-v-b5ba050b {
+    color: var(--wot-dark-color3,hsla(36,10%,90%,.8))
+}
+
+.wot-theme-dark .wd-segmented__item.is-active.data-v-b5ba050b {
+    color: var(--wot-dark-color,var(--wot-color-white,#fff))
+}
+
+.wot-theme-dark .wd-segmented__item.is-active.is-disabled.data-v-b5ba050b {
+    color: var(--wot-dark-color3,hsla(36,10%,90%,.8))
+}
+
+.wot-theme-dark .wd-segmented__item.is-disabled.data-v-b5ba050b {
+    color: var(--wot-dark-color-gray,var(--wot-color-secondary,#595959))
+}
+
+.wot-theme-dark .wd-segmented__item--active.data-v-b5ba050b {
+    background-color: var(--wot-color-theme,#4d80f0)
+}
+
+.wot-theme-dark .wd-segmented__item--active.is-disabled.data-v-b5ba050b {
+    opacity: .6
+}
+
+.wd-segmented.data-v-b5ba050b {
+    -webkit-align-items: stretch;
+    align-items: stretch;
+    background-color: var(--wot-segmented-item-bg-color,#eee);
+    border-radius: 4px;
+    box-sizing: border-box;
+    display: -webkit-flex;
+    display: flex;
+    justify-items: flex-start;
+    padding: var(--wot-segmented-padding,4px);
+    position: relative;
+    width: 100%
+}
+
+.wd-segmented__item.data-v-b5ba050b {
+    border-radius: 4px;
+    color: var(--wot-segmented-item-color,rgba(0,0,0,.85));
+    -webkit-flex: 1;
+    flex: 1;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 28px;
+    min-height: 28px;
+    min-width: 0;
+    padding: 0 12px;
+    position: relative;
+    text-align: center;
+    z-index: 1
+}
+
+.wd-segmented__item.is-active.data-v-b5ba050b {
+    font-weight: 550
+}
+
+.wd-segmented__item.is-large.data-v-b5ba050b {
+    font-size: 16px;
+    line-height: 32px;
+    min-height: 32px;
+    padding: 0 12px
+}
+
+.wd-segmented__item.is-small.data-v-b5ba050b {
+    font-size: 12px;
+    line-height: 24px;
+    min-height: 24px;
+    padding: 0 7px
+}
+
+.wd-segmented__item.is-disabled.data-v-b5ba050b {
+    color: var(--wot-segmented-item-disabled-color,rgba(0,0,0,.25));
+    cursor: no-drop
+}
+
+.wd-segmented__item--active.data-v-b5ba050b {
+    background-color: var(--wot-segmented-item-acitve-bg,#fff);
+    border-radius: 4px;
+    height: calc(100% - var(--wot-segmented-padding, 4px) * 2)
+}
+
+.wd-segmented__item--active.is-disabled.data-v-b5ba050b {
+    opacity: .8
+}
+
+.wd-segmented__item-label.data-v-b5ba050b {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap
+}

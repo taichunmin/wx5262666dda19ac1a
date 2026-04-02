@@ -1,0 +1,10 @@
+.container {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex
+}
+
+.image-item {
+    width: 100%
+}

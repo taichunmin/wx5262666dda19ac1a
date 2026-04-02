@@ -1,0 +1,80 @@
+page {
+    box-sizing: border-box;
+    font-size: 30rpx
+}
+
+wx-view {
+    box-sizing: inherit
+}
+
+.tiny-icon {
+    height: 16px;
+    margin-right: 5px;
+    width: 16px
+}
+
+.border-radius-top {
+    border-radius: 32rpx 32rpx 0 0
+}
+
+.small-icon {
+    height: 20px;
+    width: 20px
+}
+
+.middle-icon {
+    height: 30px;
+    width: 30px
+}
+
+.large-icon {
+    height: 128px;
+    width: 128px
+}
+
+.br {
+    background-color: #e6e6e6;
+    height: 1px;
+    margin: 16px 0;
+    width: 100%
+}
+
+.mb-10 {
+    margin-bottom: 10px
+}
+
+.mt-10 {
+    margin-top: 10px
+}
+
+.mt-20 {
+    margin-top: 20px
+}
+
+.mb-6 {
+    margin-bottom: 6px
+}
+
+.display-center {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    height: 100%;
+    -webkit-justify-content: center;
+    justify-content: center
+}
+
+page {
+    --status-bar-height: 25px;
+    --top-window-height: 0px;
+    --window-top: 0px;
+    --window-bottom: 0px;
+    --window-left: 0px;
+    --window-right: 0px;
+    --window-magin: 0px
+}
+
+[data-c-h="true"] {
+    display: none!important
+}

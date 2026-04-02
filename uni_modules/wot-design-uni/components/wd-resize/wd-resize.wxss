@@ -1,0 +1,22 @@
+.wd-resize__container.data-v-520f1338 {
+    min-height: 1px;
+    min-width: 1px;
+    position: absolute
+}
+
+.wd-resize__wrapper.data-v-520f1338 {
+    bottom: 0;
+    left: 0;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    top: 0;
+    visibility: hidden;
+    z-index: -9999
+}
+
+.wd-resize__wrapper--placeholder.data-v-520f1338 {
+    -webkit-animation: none;
+    animation: none;
+    transition: 0s
+}

@@ -1,0 +1,11 @@
+.wd-tab.data-v-442c2819 {
+    box-sizing: border-box;
+    -webkit-flex-shrink: 0;
+    flex-shrink: 0;
+    width: 100%
+}
+
+.wd-tab__body--inactive.data-v-442c2819 {
+    height: 0;
+    transition: height .3s ease-in-out
+}

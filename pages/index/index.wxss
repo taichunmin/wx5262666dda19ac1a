@@ -1,0 +1,138 @@
+page {
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 100vh
+}
+
+.content-wrapper,page {
+    display: -webkit-flex;
+    display: flex;
+    position: relative
+}
+
+.content-wrapper {
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    padding: 150rpx 20px 80rpx
+}
+
+.notice-bar {
+    position: absolute;
+    top: 0;
+    width: 100%
+}
+
+.cu-logo {
+    -webkit-flex: 1 1 auto;
+    flex: 1 1 auto;
+    height: 150px;
+    min-height: 150px
+}
+
+.CU-text {
+    margin-top: 10px
+}
+
+.btn-disconnect {
+    border: none!important
+}
+
+.btn-read {
+    background-color: #36f;
+    width: 100%
+}
+
+.readslot-container {
+    -webkit-flex: 1 1 auto;
+    flex: 1 1 auto;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-justify-content: center;
+    justify-content: center;
+    max-height: 400rpx
+}
+
+.action-row,.readslot-container {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    max-width: 600rpx;
+    width: 100%
+}
+
+.action-row {
+    margin-bottom: 40rpx
+}
+
+.select-slot {
+    margin-top: 2px
+}
+
+.btn-slot {
+    border: none!important
+}
+
+.btn-readslot {
+    margin-left: 10px!important;
+    width: 100%
+}
+
+.canvas-container {
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-flex: 1;
+    flex: 1
+}
+
+.canvas-container,.connect-tips {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center
+}
+
+.connect-tips {
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-flex-direction: column;
+    flex-direction: column
+}
+
+.popup-container {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    padding: 20px
+}
+
+.btn-connect {
+    margin-top: 20px;
+    width: 70%
+}
+
+.circle-container {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #000;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    font-size: 28rpx;
+    height: 400rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    width: 400rpx
+}
+
+.progress-text {
+    margin-top: 20px
+}

@@ -1,0 +1,149 @@
+.wd-swiper-nav__btn--next.data-v-b08131c2,.wd-swiper-nav__btn--prev.data-v-b08131c2 {
+    background: var(--wot-swiper-nav-btn-bg-color,var(--wot-font-gray-3,rgba(0,0,0,.4)));
+    border-radius: 50%;
+    height: var(--wot-swiper-nav-btn-size,48rpx);
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: var(--wot-swiper-nav-btn-size,48rpx)
+}
+
+.wd-swiper-nav__btn--next.data-v-b08131c2:after,.wd-swiper-nav__btn--prev.data-v-b08131c2:after {
+    border-color: var(--wot-swiper-nav-btn-color,var(--wot-font-white-1,#fff));
+    border-style: solid;
+    content: "";
+    display: block;
+    height: 12rpx;
+    left: 50%;
+    position: absolute;
+    top: 50%;
+    width: 12rpx
+}
+
+.wd-swiper-nav__btn--prev.data-v-b08131c2 {
+    left: 30rpx
+}
+
+.wd-swiper-nav__btn--prev.data-v-b08131c2:after {
+    border-width: 2rpx 0 0 2rpx;
+    margin-left: 4rpx;
+    -webkit-transform: translate(-50%,-50%) rotate(-45deg);
+    transform: translate(-50%,-50%) rotate(-45deg)
+}
+
+.wd-swiper-nav__btn--next.data-v-b08131c2 {
+    right: 30rpx
+}
+
+.wd-swiper-nav__btn--next.data-v-b08131c2:after {
+    border-width: 2rpx 2rpx 0 0;
+    margin-left: -4rpx;
+    -webkit-transform: translate(-50%,-50%) rotate(45deg);
+    transform: translate(-50%,-50%) rotate(45deg)
+}
+
+.wd-swiper-nav--dots-bar.data-v-b08131c2,.wd-swiper-nav--dots.data-v-b08131c2 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row
+}
+
+.wd-swiper-nav--fraction.data-v-b08131c2 {
+    background: var(--wot-swiper-nav-fraction-bg-color,var(--wot-font-gray-3,rgba(0,0,0,.4)));
+    border-radius: calc(var(--wot-swiper-nav-fraction-height, 48rpx) / 2);
+    color: var(--wot-swiper-nav-fraction-color,var(--wot-font-white-1,#fff));
+    font-size: var(--wot-swiper-nav-fraction-font-size,24rpx);
+    height: var(--wot-swiper-nav-fraction-height,48rpx);
+    line-height: var(--wot-swiper-nav-fraction-height,48rpx);
+    padding: 0 16rpx
+}
+
+.wd-swiper-nav__item--dots-bar.data-v-b08131c2,.wd-swiper-nav__item--dots.data-v-b08131c2 {
+    background: var(--wot-swiper-nav-dot-color,var(--wot-font-white-2,hsla(0,0%,100%,.55)));
+    border-radius: 50%;
+    height: var(--wot-swiper-nav-dot-size,12rpx);
+    margin: 0 10rpx;
+    transition: all .4s ease-in;
+    width: var(--wot-swiper-nav-dot-size,12rpx)
+}
+
+.wd-swiper-nav__item--dots-bar.is-vertical.data-v-b08131c2,.wd-swiper-nav__item--dots.is-vertical.data-v-b08131c2 {
+    margin: 10rpx 0
+}
+
+.wd-swiper-nav__item--dots-bar.is-active.data-v-b08131c2,.wd-swiper-nav__item--dots.is-active.data-v-b08131c2 {
+    background-color: var(--wot-swiper-nav-dot-active-color,var(--wot-font-white-1,#fff))
+}
+
+.wd-swiper-nav__item--dots-bar.is-vertical.is-active.data-v-b08131c2 {
+    height: var(--wot-swiper-nav-dots-bar-active-width,40rpx);
+    width: var(--wot-swiper-nav-dot-size,12rpx)
+}
+
+.wd-swiper-nav__item--dots-bar.is-active.data-v-b08131c2 {
+    background-color: var(--wot-swiper-nav-dot-active-color,var(--wot-font-white-1,#fff));
+    border-radius: calc(var(--wot-swiper-nav-dot-size, 12rpx) / 2);
+    width: var(--wot-swiper-nav-dots-bar-active-width,40rpx)
+}
+
+.wd-swiper-nav--left.data-v-b08131c2 {
+    left: 24rpx
+}
+
+.wd-swiper-nav--left.data-v-b08131c2,.wd-swiper-nav--right.data-v-b08131c2 {
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%)
+}
+
+.wd-swiper-nav--right.data-v-b08131c2 {
+    right: 24rpx
+}
+
+.wd-swiper-nav--top-left.data-v-b08131c2 {
+    left: 24rpx;
+    position: absolute;
+    top: 24rpx
+}
+
+.wd-swiper-nav--top.data-v-b08131c2 {
+    left: 50%;
+    position: absolute;
+    top: 24rpx;
+    -webkit-transform: translate(-50%);
+    transform: translate(-50%)
+}
+
+.wd-swiper-nav--top-right.data-v-b08131c2 {
+    position: absolute;
+    right: 24rpx;
+    top: 24rpx
+}
+
+.wd-swiper-nav--bottom-left.data-v-b08131c2 {
+    bottom: 24rpx;
+    left: 24rpx;
+    position: absolute
+}
+
+.wd-swiper-nav--bottom.data-v-b08131c2 {
+    bottom: 24rpx;
+    left: 50%;
+    position: absolute;
+    -webkit-transform: translate(-50%);
+    transform: translate(-50%)
+}
+
+.wd-swiper-nav--bottom-right.data-v-b08131c2 {
+    bottom: 24rpx;
+    position: absolute;
+    right: 24rpx
+}
+
+.wd-swiper-nav--vertical.data-v-b08131c2 {
+    -webkit-flex-direction: column;
+    flex-direction: column
+}

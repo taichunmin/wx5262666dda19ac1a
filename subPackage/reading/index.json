@@ -1,0 +1,19 @@
+{
+  "navigationBarTitleText": "读卡片",
+  "usingComponents": {
+    "device-status": "../../components/device-status/device-status",
+    "searching": "../../components/searching/searching",
+    "wd-status-tip": "../../uni_modules/wot-design-uni/components/wd-status-tip/wd-status-tip",
+    "wd-text": "../../uni_modules/wot-design-uni/components/wd-text/wd-text",
+    "wd-button": "../../uni_modules/wot-design-uni/components/wd-button/wd-button",
+    "keys-sector": "../../components/keys-sector/keys-sector",
+    "uni-data-select": "../../uni_modules/uni-data-select/components/uni-data-select/uni-data-select",
+    "wd-input": "../../uni_modules/wot-design-uni/components/wd-input/wd-input",
+    "wd-action-sheet": "../../uni_modules/wot-design-uni/components/wd-action-sheet/wd-action-sheet",
+    "wd-icon": "../../uni_modules/wot-design-uni/components/wd-icon/wd-icon",
+    "wd-popup": "../../uni_modules/wot-design-uni/components/wd-popup/wd-popup",
+    "uni-popup-dialog": "../../uni_modules/uni-popup/components/uni-popup-dialog/uni-popup-dialog",
+    "uni-popup": "../../uni_modules/uni-popup/components/uni-popup/uni-popup",
+    "wd-message-box": "../../uni_modules/wot-design-uni/components/wd-message-box/wd-message-box"
+  }
+}

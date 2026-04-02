@@ -1,0 +1,15 @@
+{
+  "navigationBarTitleText": "首页",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "device-status": "../../components/device-status/device-status",
+    "wd-text": "../../uni_modules/wot-design-uni/components/wd-text/wd-text",
+    "wd-button": "../../uni_modules/wot-design-uni/components/wd-button/wd-button",
+    "wd-picker": "../../uni_modules/wot-design-uni/components/wd-picker/wd-picker",
+    "searching-canvas": "../../components/searching-canvas/searching-canvas",
+    "wd-img": "../../uni_modules/wot-design-uni/components/wd-img/wd-img",
+    "wd-action-sheet": "../../uni_modules/wot-design-uni/components/wd-action-sheet/wd-action-sheet",
+    "wd-circle": "../../uni_modules/wot-design-uni/components/wd-circle/wd-circle",
+    "wd-popup": "../../uni_modules/wot-design-uni/components/wd-popup/wd-popup"
+  }
+}

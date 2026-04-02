@@ -1,0 +1,231 @@
+page {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 100vh
+}
+
+.content-wrapper,.notfound-container,.searching-container {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 100%
+}
+
+.notfound-container,.searching-container {
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-justify-content: center;
+    justify-content: center
+}
+
+.notfound-text {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    margin-top: 20px
+}
+
+.btn-read-again {
+    margin-top: 30px;
+    width: 60%
+}
+
+.reading-container {
+    -webkit-align-items: center;
+    align-items: center;
+    max-width: 500px
+}
+
+.readed-info,.reading-container {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column
+}
+
+.readed-info {
+    background-color: #36f;
+    border-radius: 8px;
+    height: 300rpx;
+    margin-top: 20px;
+    max-height: 400px;
+    padding: 20px;
+    width: 80%
+}
+
+.readed-info wx-text {
+    font-size: 34rpx;
+    margin-bottom: 5px
+}
+
+.reading-status {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 200rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    max-height: 400px;
+    width: 80%
+}
+
+.info {
+    display: block;
+    font-size: 22rpx;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    white-space: normal;
+    word-break: break-all
+}
+
+.readed-text {
+    color: #000;
+    font-size: 40rpx;
+    font-weight: 700;
+    margin-top: 8px
+}
+
+.keys-sector {
+    max-width: 400px;
+    width: 80%
+}
+
+.readed-container {
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 100%;
+    padding: 20px 20px 30px
+}
+
+.format-btn,.readed-container {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex
+}
+
+.format-btn {
+    background-color: initial;
+    border: none;
+    color: #36f;
+    font-size: 18rpx;
+    -webkit-justify-content: center;
+    justify-content: center
+}
+
+.wcu-cover {
+    display: -webkit-flex;
+    display: flex;
+    margin-top: auto;
+    max-width: 400px;
+    width: 100%
+}
+
+.wcu-select {
+    -webkit-flex: 1;
+    flex: 1
+}
+
+.writeCU {
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: #2979ff;
+    border: none;
+    border-radius: 12px;
+    -webkit-flex: 3;
+    flex: 3;
+    -webkit-justify-content: center;
+    justify-content: center;
+    margin-left: 10px
+}
+
+.btn-group,.writeCU {
+    display: -webkit-flex;
+    display: flex
+}
+
+.btn-group {
+    margin-top: 20px;
+    max-width: 400px;
+    width: 100%
+}
+
+.btn-group wx-button {
+    width: 100%
+}
+
+.btn-card {
+    margin-left: 10px!important
+}
+
+.popup-container {
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-justify-content: center;
+    justify-content: center;
+    padding: 20px
+}
+
+.popup-container,.popup-header {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex
+}
+
+.popup-header {
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    width: 100%
+}
+
+.popup-header-text {
+    font-size: 28rpx
+}
+
+.save-card {
+    margin-top: 30px;
+    width: 70%
+}
+
+.popup-content {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 100%;
+    -webkit-justify-content: center;
+    justify-content: center;
+    padding: 20px;
+    width: 100%
+}
+
+.popup-content wx-button {
+    margin-bottom: 10px
+}
+
+.sniff-popup-content {
+    -webkit-align-items: start;
+    align-items: start;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    font-size: 22rpx
+}
+
+.select-container {
+    height: 100%;
+    width: 100%
+}

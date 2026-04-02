@@ -1,0 +1,13 @@
+{
+  "navigationBarTitleText": "",
+  "usingComponents": {
+    "device-status": "../../components/device-status/device-status",
+    "wd-swiper": "../../uni_modules/wot-design-uni/components/wd-swiper/wd-swiper",
+    "wd-text": "../../uni_modules/wot-design-uni/components/wd-text/wd-text",
+    "wd-tab": "../../uni_modules/wot-design-uni/components/wd-tab/wd-tab",
+    "wd-tabs": "../../uni_modules/wot-design-uni/components/wd-tabs/wd-tabs",
+    "uni-data-select": "../../uni_modules/uni-data-select/components/uni-data-select/uni-data-select",
+    "wd-button": "../../uni_modules/wot-design-uni/components/wd-button/wd-button",
+    "wd-message-box": "../../uni_modules/wot-design-uni/components/wd-message-box/wd-message-box"
+  }
+}

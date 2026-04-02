@@ -1,0 +1,198 @@
+.wot-theme-dark .wd-action-sheet.data-v-11a2f132 {
+    background-color: var(--wot-dark-background2,#1b1b1b);
+    color: var(--wot-dark-color,var(--wot-color-white,#fff))
+}
+
+.wot-theme-dark .wd-action-sheet__action.data-v-11a2f132 {
+    background: var(--wot-dark-background2,#1b1b1b);
+    color: var(--wot-dark-color,var(--wot-color-white,#fff))
+}
+
+.wot-theme-dark .wd-action-sheet__action.data-v-11a2f132:not(.wd-action-sheet__action--disabled):not(.wd-action-sheet__action--loading):active {
+    background: var(--wot-dark-background4,#323233)
+}
+
+.wot-theme-dark .wd-action-sheet__action--disabled.data-v-11a2f132 {
+    color: var(--wot-dark-color-gray,var(--wot-color-secondary,#595959))
+}
+
+.wot-theme-dark .wd-action-sheet__subname.data-v-11a2f132 {
+    color: var(--wot-dark-color3,hsla(36,10%,90%,.8))
+}
+
+.wot-theme-dark .wd-action-sheet__cancel.data-v-11a2f132 {
+    background: var(--wot-dark-background4,#323233);
+    color: var(--wot-dark-color,var(--wot-color-white,#fff))
+}
+
+.wot-theme-dark .wd-action-sheet__cancel.data-v-11a2f132:active {
+    background: var(--wot-dark-background5,#646566)
+}
+
+.wot-theme-dark .wd-action-sheet.data-v-11a2f132 .wd-action-sheet__close {
+    color: var(--wot-dark-color3,hsla(36,10%,90%,.8))
+}
+
+.wot-theme-dark .wd-action-sheet__header.data-v-11a2f132,.wot-theme-dark .wd-action-sheet__panel-title.data-v-11a2f132 {
+    color: var(--wot-dark-color,var(--wot-color-white,#fff))
+}
+
+.wd-action-sheet.data-v-11a2f132 {
+    background-color: var(--wot-color-white,#fff);
+    padding-bottom: 1px
+}
+
+.data-v-11a2f132 .wd-action-sheet__popup {
+    border-radius: var(--wot-action-sheet-radius,16px) var(--wot-action-sheet-radius,16px) 0 0
+}
+
+.wd-action-sheet__actions.data-v-11a2f132 {
+    -webkit-overflow-scrolling: touch;
+    max-height: 50vh;
+    overflow-y: auto;
+    padding: 8px 0
+}
+
+.wd-action-sheet__action.data-v-11a2f132 {
+    background: var(--wot-action-sheet-bg,var(--wot-color-white,#fff));
+    border: none;
+    color: var(--wot-action-sheet-color,rgba(0,0,0,.85));
+    display: block;
+    font-size: var(--wot-action-sheet-fs,var(--wot-fs-title,16px));
+    height: var(--wot-action-sheet-action-height,48px);
+    line-height: var(--wot-action-sheet-action-height,48px);
+    outline: none;
+    position: relative;
+    text-align: center;
+    width: 100%
+}
+
+.wd-action-sheet__action.data-v-11a2f132:after {
+    display: none
+}
+
+.wd-action-sheet__action.data-v-11a2f132:not(.wd-action-sheet__action--disabled):not(.wd-action-sheet__action--loading):active {
+    background: var(--wot-action-sheet-active-color,var(--wot-color-bg,#f5f5f5))
+}
+
+.wd-action-sheet__action--disabled.data-v-11a2f132 {
+    color: var(--wot-action-sheet-disabled-color,rgba(0,0,0,.25));
+    cursor: not-allowed
+}
+
+.wd-action-sheet__action--loading.data-v-11a2f132 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    line-height: normal
+}
+
+.data-v-11a2f132 .wd-action-sheet__action-loading {
+    height: var(--wot-action-sheet-loading-size,20px);
+    width: var(--wot-action-sheet-loading-size,20px)
+}
+
+.wd-action-sheet__name.data-v-11a2f132 {
+    display: inline-block
+}
+
+.wd-action-sheet__subname.data-v-11a2f132 {
+    color: var(--wot-action-sheet-subname-color,rgba(0,0,0,.45));
+    display: inline-block;
+    font-size: var(--wot-action-sheet-subname-fs,var(--wot-fs-secondary,12px));
+    margin-left: 4px
+}
+
+.wd-action-sheet__cancel.data-v-11a2f132 {
+    background: var(--wot-action-sheet-cancel-bg,#f0f0f0);
+    border: none;
+    border-radius: var(--wot-action-sheet-cancel-radius,22px);
+    color: var(--wot-action-sheet-cancel-color,#131415);
+    display: block;
+    font-size: var(--wot-action-sheet-fs,var(--wot-fs-title,16px));
+    font-weight: var(--wot-action-sheet-weight,500);
+    line-height: var(--wot-action-sheet-cancel-height,44px);
+    margin: 0 auto 24px;
+    outline: none;
+    padding: 0;
+    text-align: center;
+    width: calc(100% - 48px)
+}
+
+.wd-action-sheet__cancel.data-v-11a2f132:active {
+    background: var(--wot-action-sheet-active-color,var(--wot-color-bg,#f5f5f5))
+}
+
+.wd-action-sheet__cancel.data-v-11a2f132:after {
+    display: none
+}
+
+.wd-action-sheet__header.data-v-11a2f132 {
+    color: var(--wot-action-sheet-color,rgba(0,0,0,.85));
+    font-size: var(--wot-action-sheet-title-fs,var(--wot-fs-title,16px));
+    font-weight: var(--wot-action-sheet-weight,500);
+    height: var(--wot-action-sheet-title-height,64px);
+    line-height: var(--wot-action-sheet-title-height,64px);
+    position: relative;
+    text-align: center
+}
+
+.data-v-11a2f132 .wd-action-sheet__close {
+    color: var(--wot-action-sheet-close-color,rgba(0,0,0,.65));
+    font-size: var(--wot-action-sheet-close-fs,var(--wot-fs-title,16px));
+    line-height: 1.1;
+    position: absolute;
+    right: var(--wot-action-sheet-close-right,15px);
+    top: var(--wot-action-sheet-close-top,25px);
+    -webkit-transform: rotate(-45deg);
+    transform: rotate(-45deg)
+}
+
+.wd-action-sheet__panels.data-v-11a2f132 {
+    height: 84px;
+    overflow-y: hidden
+}
+
+.wd-action-sheet__panels.data-v-11a2f132:first-of-type {
+    margin-top: 20px
+}
+
+.wd-action-sheet__panels.data-v-11a2f132:last-of-type {
+    margin-bottom: 12px
+}
+
+.wd-action-sheet__panels-content.data-v-11a2f132 {
+    -webkit-overflow-scrolling: touch;
+    display: -webkit-flex;
+    display: flex;
+    overflow-x: auto
+}
+
+.wd-action-sheet__panel.data-v-11a2f132 {
+    display: inline-block;
+    -webkit-flex: 0 0 auto;
+    flex: 0 0 auto;
+    padding: var(--wot-action-sheet-panel-padding,12px 0 11px);
+    width: 88px
+}
+
+.wd-action-sheet__panel-img.data-v-11a2f132 {
+    border-radius: var(--wot-action-sheet-panel-img-radius,4px);
+    display: block;
+    height: var(--wot-action-sheet-panel-img-fs,40px);
+    margin: 0 auto 7px;
+    width: var(--wot-action-sheet-panel-img-fs,40px)
+}
+
+.wd-action-sheet__panel-title.data-v-11a2f132 {
+    color: var(--wot-action-sheet-color,rgba(0,0,0,.85));
+    font-size: var(--wot-action-sheet-subname-fs,var(--wot-fs-secondary,12px));
+    line-height: 1.2;
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap
+}

@@ -1,0 +1,196 @@
+page {
+    background-color: #f0f2f5;
+    box-sizing: border-box;
+    height: 100vh
+}
+
+.connected-container,page {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column
+}
+
+.connected-container {
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-flex: 1;
+    flex: 1;
+    padding: 30px;
+    position: relative
+}
+
+.device-name {
+    font-size: 30px
+}
+
+.device-status {
+    -webkit-align-items: center;
+    align-items: center
+}
+
+.device-status,.popup-content {
+    display: -webkit-flex;
+    display: flex
+}
+
+.popup-content {
+    -webkit-flex-direction: column;
+    flex-direction: column
+}
+
+.content1,.content2 {
+    -webkit-align-items: end;
+    align-items: end
+}
+
+.content1,.content2,.slot-action {
+    display: -webkit-flex;
+    display: flex
+}
+
+.slot-action {
+    -webkit-align-items: center;
+    align-items: center;
+    margin-bottom: 4px
+}
+
+.close-icon,.switch {
+    margin-left: 10px
+}
+
+.device-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,.1);
+    padding: 24px;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+    transition-duration: .3s;
+    transition-property: -webkit-transform;
+    transition-property: transform;
+    transition-property: transform,-webkit-transform;
+    width: 100%
+}
+
+.device-card:hover {
+    -webkit-transform: scale(1.02);
+    transform: scale(1.02)
+}
+
+.scroll-slot-container {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    width: 100%
+}
+
+.device-card__name {
+    color: #1f2937;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px
+}
+
+.device-card__details {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    margin-top: 10px
+}
+
+.device-card__ble-address {
+    color: #4b5563;
+    font-size: 12px
+}
+
+.bluetooth-icon {
+    margin-left: 10px
+}
+
+.battery {
+    margin-left: auto;
+    scale: .8
+}
+
+.disconnected-container {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 100%;
+    -webkit-justify-content: center;
+    justify-content: center
+}
+
+.icon-wrapper {
+    margin-bottom: 48px
+}
+
+.disconnected-title {
+    color: #374151;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    text-align: center
+}
+
+.setting-container {
+    border-radius: 32rpx;
+    height: 80vh;
+    padding: 20px;
+    width: 80vw
+}
+
+.scroll-container,.setting-container {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column
+}
+
+.scroll-container {
+    height: 100%;
+    overflow-y: scroll;
+    scrollbar-width: none
+}
+
+.section-content {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    font-size: 18rpx;
+    padding: 20px
+}
+
+.git-version {
+    -webkit-align-self: flex-start;
+    align-self: flex-start;
+    font-size: 18rpx
+}
+
+.circle-container {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #000;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    font-size: 28rpx;
+    height: 400rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    width: 400rpx
+}
+
+.progress-text {
+    margin-top: 20px
+}
